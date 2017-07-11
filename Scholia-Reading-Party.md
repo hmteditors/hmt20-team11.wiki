@@ -1,5 +1,5 @@
 
-***FOLIO URN***: urn:cite2:hmt:vaimg.2017a:VA261RN_0431
+***FOLIO URN***: urn:cite2:hmt:vaimg.2017a:VA261RN_0431 http://www.homermultitext.org/ict2/index.html
 
 ***CONTEXT***: All the gods have picked sides and join the battle.
 
