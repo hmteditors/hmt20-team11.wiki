@@ -12,14 +12,25 @@ For the god is a lover of war, and the Trojans are lovers of war also. And Apoll
 
 
 ***QUESTIONS***:
-<u1>
-<l1>Why does Hera's domain, the air surrounding the earth, oppose the moon?</l1>
-<l2>What is the distinction between partial fire and complete fire? Why is Poseidon's domain "fluid" when he is the god of the sea and Dionysus has domain over the *hugra phusis*?</l2>
-<l3>Why is this scholion so late, while the gods have already been involved for such a long time and it would have been sensible to include a preliminary explanation of their sensibilities?</l3>
-</u1>
+
+Why does Hera's domain, the air surrounding the earth, oppose the moon?
+
+
+What is the distinction between partial fire and complete fire? Why is Poseidon's domain "fluid" when he is the god of the sea and Dionysus has domain over the *hugra phusis*?
+
+
+Why is this scholion so late, while the gods have already been involved for such a long time and it would have been sensible to include a preliminary explanation of their sensibilities?
+
+
+
 
 ***EXPLANATIONS***:
-1.) Poseidon and Apollo were forced by Zeus to serve under Laomedon for a year and build the walls of Troy. Afterwards, Laomedon refused to pay the gods for their services.
-2.) Hugra Phusis: https://chs.harvard.edu/CHS/article/display/5594
-3.) Odysseus and Menelaus were sent to the Trojans at the beginning of the war in order to retrieve Helen but were rejected on advice by Antimachus, who argued to kill Menelaus.
+
+Poseidon and Apollo were forced by Zeus to serve under Laomedon for a year and build the walls of Troy. Afterwards, Laomedon refused to pay the gods for their services.
+
+
+Hugra Phusis: https://chs.harvard.edu/CHS/article/display/5594
+
+
+Odysseus and Menelaus were sent to the Trojans at the beginning of the war in order to retrieve Helen but were rejected on advice by Antimachus, who argued to kill Menelaus.
 
