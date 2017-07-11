@@ -29,7 +29,7 @@ Why is this scholion so late, while the gods have already been involved for such
 Poseidon and Apollo were forced by Zeus to serve under Laomedon for a year and build the walls of Troy. Afterwards, Laomedon refused to pay the gods for their services.
 
 
-Hugra Phusis: https://chs.harvard.edu/CHS/article/display/5594
+hugra phusis: https://chs.harvard.edu/CHS/article/display/5594
 
 
 Odysseus and Menelaus were sent to the Trojans at the beginning of the war in order to retrieve Helen but were rejected on advice by Antimachus, who argued to kill Menelaus.
