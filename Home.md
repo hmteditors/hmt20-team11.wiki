@@ -1,6 +1,6 @@
 Scholia Reading Party
 
-** *folio urn* **: urn:cite2:hmt:vaimg.2017a:VA261RN_0431
+***folio urn***: urn:cite2:hmt:vaimg.2017a:VA261RN_0431
 
 *context*: All the gods have picked sides and join the battle.
 
